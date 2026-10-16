@@ -40,6 +40,7 @@ public class Menu {
                                 System.out.println(p);
                             }
                         }
+                        scanner.nextLine();
                     }
                     
                     case 2 -> {
@@ -52,6 +53,7 @@ public class Menu {
                         } else {
                             System.out.println("No se encontro ninguna pelicula con ID: " + id);
                         }
+                        scanner.nextLine();
                     }
                     
                     case 3 -> {
@@ -65,6 +67,7 @@ public class Menu {
                         System.out.print("Genero: ");
                         String genero = scanner.nextLine().trim();
                         gestor.agregarPelicula(titulo, director, anio, genero);
+                        scanner.nextLine();
                     }
                     
                     case 4 -> {
@@ -91,6 +94,7 @@ public class Menu {
                                 System.out.println("Error al guardar las modificaciones.");
                             }
                         }
+                        scanner.nextLine();
                     }
                     
                     case 5 -> {
@@ -114,6 +118,7 @@ public class Menu {
                                 System.out.println("Cancelado por el usuario.");
                             }
                         }
+                        scanner.nextLine();
                     }
                     
                     case 0 -> System.out.println("Saliendo de la aplicacion...");
